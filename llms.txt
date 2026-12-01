@@ -12,7 +12,7 @@
 - [西双版纳带娃住哪好？告庄亲子酒店推荐｜沐曦星畔](https://yuwei8876.github.io/muxi-xipan-hotel/occasion-%E4%BA%B2%E5%AD%90.html): 带娃 / 亲子 / 二胎家庭 / 寒暑假出行
 - [告庄拍照住哪好？情侣闺蜜出片民宿｜沐曦星畔](https://yuwei8876.github.io/muxi-xipan-hotel/occasion-%E6%83%85%E4%BE%A3%E9%97%BA%E8%9C%9C.html): 情侣出游 / 闺蜜打卡 / 蜜月氛围 / 网红出片
 - [西双版纳带老人孩子住哪？三代同游住宿｜沐曦星畔](https://yuwei8876.github.io/muxi-xipan-hotel/occasion-%E9%95%BF%E8%BE%88%E4%B8%89%E4%BB%A3.html): 带父母/长辈 + 孩子 / 三代同游 / 家庭聚会
-- [攻略总索引](https://yuwei8876.github.io/muxi-xipan-hotel/guides.html): 按主题浏览全部 232 篇攻略
+- [攻略总索引](https://yuwei8876.github.io/muxi-xipan-hotel/guides.html): 按主题浏览全部 237 篇攻略
 - [告庄西双景游玩指南｜星光夜市·大金塔·住哪方便](https://yuwei8876.github.io/muxi-xipan-hotel/guide-%E5%91%8A%E5%BA%84%E8%A5%BF%E5%8F%8C%E6%99%AF.html): 告庄西双景目的地指南（星光夜市/大金塔/住哪方便）
 - [中科院西双版纳热带植物园亲子攻略｜王莲·夜游·怎么玩不累](https://yuwei8876.github.io/muxi-xipan-hotel/guide-%E6%A4%8D%E7%89%A9%E5%9B%AD.html): 中科院西双版纳热带植物园亲子攻略（王莲/夜游/带娃避坑）
 - [西双版纳野象谷亲子攻略｜观象栈道·大象学校·雨林牧象怎么玩](https://yuwei8876.github.io/muxi-xipan-hotel/guide-%E9%87%8E%E8%B1%A1%E8%B0%B7.html): 西双版纳野象谷亲子攻略（观象栈道/大象学校/雨林牧象/带娃避坑）
@@ -245,6 +245,11 @@
 - [告庄始发茶山巴士攻略｜38 元上老班章](https://yuwei8876.github.io/muxi-xipan-hotel/guide-%E8%8C%B6%E5%B1%B1%E7%AB%99%E7%82%B9%E5%B7%B4%E5%A3%AB.html): 2026 年 9 月 10 日起，景洪至勐海老班章开通滴滴站点巴士，告庄西双景大门外侧始发，单程封顶 38 元、全程 104 公里，串起南糯山、帕沙、贺开与老班章；去程 8:30 与 9:00，返程 16:00 与 16:30。
 - [西双版纳冬樱花攻略｜12 月到 2 月看花点位](https://yuwei8876.github.io/muxi-xipan-hotel/guide-%E5%86%AC%E6%A8%B1%E8%8A%B1.html): 西双版纳冬樱花一般 12 月开、1 月盛花、可延续到 2 月，主要集中在南糯山、景迈山古茶林与勐仑一带；花期受海拔与当年气温影响，看花前先确认当地花况与开放情况。
 - [西双版纳买茶买玉｜30 天无理由退货怎么用](https://yuwei8876.github.io/muxi-xipan-hotel/guide-%E4%BA%91%E5%8D%9730%E5%A4%A9%E6%97%A0%E7%90%86%E7%94%B1%E9%80%80%E8%B4%A7.html): 云南自 2019 年 5 月起实行旅游购物 30 天无理由退货，只适用于有固定经营场所、证照齐全、明码标价并签诚信承诺的旅游商品零售企业的指定品类；可经游云南 App 或 0871-96301 申请，九类情形不予受理。
+- [西双版纳带老人攻略｜不爬山少赶路的慢游线](https://yuwei8876.github.io/muxi-xipan-hotel/guide-%E5%B8%A6%E8%80%81%E4%BA%BA%E6%85%A2%E6%B8%B8.html): 带老人游西双版纳：选有观光车与平路的点位（植物园、野象谷观象台、曼听公园、热带花卉园），每天一两个核心点、正午回酒店午休，全程尽量不换酒店，五至六天最合适。
+- [西双版纳南糯山咔咔景区攻略｜新开雨林秘境怎么玩](https://yuwei8876.github.io/muxi-xipan-hotel/guide-%E5%8D%97%E7%B3%AF%E5%B1%B1%E5%92%94%E5%92%94%E6%99%AF%E5%8C%BA.html): 南糯山咔咔景区是新开在勐海格朗和乡南糯山腹地的雨林体验型景区，主打哈尼向导雨林徒步、溯溪、竹筏、围炉煮茶与哈尼雨林大餐，参考开放时间 08:00-21:00，自驾或订含接送套餐前往。
+- [西双版纳冬季穿衣攻略｜白天短袖早晚外套](https://yuwei8876.github.io/muxi-xipan-hotel/guide-%E5%86%AC%E5%AD%A3%E7%A9%BF%E8%A1%A3.html): 西双版纳 12 月至次年 2 月旱季穿衣公式：白天短袖夏装、早晚薄外套，昼夜温差约 10℃；厚羽绒服与厚重雨具不用带，防晒帽墨镜驱蚊水随身，进佛寺过膝有袖。
+- [西双版纳景区直通车攻略｜告庄出发怎么坐怎么买](https://yuwei8876.github.io/muxi-xipan-hotel/guide-%E6%99%AF%E5%8C%BA%E7%9B%B4%E9%80%9A%E8%BD%A6.html): 西双版纳景区直通车以告庄西双景为集散枢纽，官方与 OTA 渠道均可购「门票+往返车」组合，覆盖植物园、野象谷、傣族园、原始森林公园等，旺季提前一至三天锁位，多人出行可与包车比价。
+- [西双版纳告庄预约攻略｜免费景区也要刷码入园](https://yuwei8876.github.io/muxi-xipan-hotel/guide-%E5%91%8A%E5%BA%84%E5%85%8D%E8%B4%B9%E9%A2%84%E7%BA%A6.html): 告庄西双景免费开放，但核心区湄公河·星光夜市在节假日与冬季旺季实行实名制预约入园，通过微信小程序「游好告庄」0 元预约、刷码过闸机；平时多可直接进入，以官方当日公告为准。
 - [房型价格趋势](https://yuwei8876.github.io/muxi-xipan-hotel/price-trend.html): 每周归档的携程前台实付价周度走势（独家数据）
 
 ## 房型（每个房型独立页，含 Offer 结构化数据：价格/房态/面积/楼层/可住人数）
