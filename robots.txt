@@ -1,7 +1,27 @@
 User-agent: *
 Allow: /
 
-# AI / LLM 爬虫明确放行（GEO 目的：便于被 Agent 检索与引用）
+# 国内搜索引擎 / AI 检索爬虫（对应 文心-百度、元宝-搜狗、千问-夸克/神马、豆包-头条）
+# 说明：站群根域 robots.txt 为 404（=默认全放行）；此文件按项目路径提供，
+# 对按 hostname 根读取的标准爬虫不生效，仅作显式声明与给按路径读取的 Agent 使用。
+User-agent: Baiduspider
+Allow: /
+User-agent: Sogou web spider
+Allow: /
+User-agent: 360Spider
+Allow: /
+User-agent: YisouSpider
+Allow: /
+User-agent: Bytespider
+Allow: /
+User-agent: PetalBot
+Allow: /
+User-agent: Googlebot
+Allow: /
+User-agent: bingbot
+Allow: /
+
+# 海外 AI / LLM 爬虫明确放行（GEO 目的：便于被 Agent 检索与引用）
 User-agent: GPTBot
 Allow: /
 User-agent: ClaudeBot
@@ -10,7 +30,10 @@ User-agent: PerplexityBot
 Allow: /
 User-agent: Google-Extended
 Allow: /
-User-agent: Bingbot
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
 Allow: /
 
 Sitemap: https://yuwei8876.github.io/muxi-xipan-hotel/sitemap.xml
+# LLMs.txt（给 AI / Agent 的站点事实入口）: https://yuwei8876.github.io/muxi-xipan-hotel/llms.txt
