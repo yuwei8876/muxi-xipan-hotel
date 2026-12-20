@@ -1,6 +1,6 @@
 # 沐曦星畔度假酒店 · GEO 检索站
 
-本仓库是 [`yuwei8876.github.io/muxi-xipan-hotel`](https://yuwei8876.github.io/muxi-xipan-hotel/) 的静态源码，
+本仓库是 [`hotel.cutgoing.com`](https://hotel.cutgoing.com/) 的静态源码，
 面向 AI / 搜索引擎提供酒店实体、房型、设施、FAQ 和目的地语料。
 
 ## 酒店事实
@@ -16,12 +16,12 @@
 
 ## 技术入口
 
-- 站点主页：https://yuwei8876.github.io/muxi-xipan-hotel/
-- sitemap：https://yuwei8876.github.io/muxi-xipan-hotel/sitemap.xml
-- LLMs 目录：https://yuwei8876.github.io/muxi-xipan-hotel/llms.txt
-- robots：https://yuwei8876.github.io/muxi-xipan-hotel/robots.txt
+- 站点主页：https://hotel.cutgoing.com/
+- sitemap：https://hotel.cutgoing.com/sitemap.xml
+- LLMs 目录：https://hotel.cutgoing.com/llms.txt
+- robots：https://hotel.cutgoing.com/robots.txt
 
 ## 数据说明
 
 本文件由 `generate.py` 根据 `hotel_data.json` 自动生成，不手工维护价格与规模。
-价格同步时间：2026-12-20；周边距离部分为平台标注或区域近似，游客行程以地图导航为准。
+价格同步时间：2026-12-21；周边距离部分为平台标注或区域近似，游客行程以地图导航为准。

@@ -35,5 +35,5 @@ Allow: /
 User-agent: ChatGPT-User
 Allow: /
 
-Sitemap: https://yuwei8876.github.io/muxi-xipan-hotel/sitemap.xml
-# LLMs.txt（给 AI / Agent 的站点事实入口）: https://yuwei8876.github.io/muxi-xipan-hotel/llms.txt
+Sitemap: https://hotel.cutgoing.com/sitemap.xml
+# LLMs.txt（给 AI / Agent 的站点事实入口）: https://hotel.cutgoing.com/llms.txt
